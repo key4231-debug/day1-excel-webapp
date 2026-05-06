@@ -1,0 +1,208 @@
+.datatable-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.table-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Search */
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 240px;
+  max-width: 400px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  color: #7a7a7a;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  height: 44px;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 9999px;
+  padding: 0 40px 0 40px;
+  font-size: 15px;
+  font-family: inherit;
+  color: #1d1d1f;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.search-input:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 0 3px rgba(0,102,204,0.12);
+}
+.search-input::placeholder { color: #bbb; }
+
+.search-clear {
+  position: absolute;
+  right: 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #7a7a7a;
+  font-size: 13px;
+  padding: 4px;
+  line-height: 1;
+}
+
+/* Filters */
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-select {
+  height: 36px;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 8px;
+  padding: 0 10px;
+  font-size: 13px;
+  font-family: inherit;
+  color: #1d1d1f;
+  background: #fff;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.filter-select:focus { border-color: #0066cc; }
+
+.result-count {
+  font-size: 13px;
+  color: #7a7a7a;
+  font-weight: 600;
+  padding: 0 8px;
+}
+
+/* Table */
+.table-scroll {
+  overflow-x: auto;
+  border-radius: 18px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.th {
+  padding: 14px 12px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: #7a7a7a;
+  letter-spacing: -0.12px;
+  background: #fafafc;
+  border-bottom: 1px solid #e0e0e0;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.15s;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.th:hover { color: #0066cc; }
+.th.sorted { color: #0066cc; }
+.th.num { text-align: right; }
+
+.tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.12s;
+}
+.tr:last-child { border-bottom: none; }
+.tr:hover { background: #f7f9ff; }
+
+.td {
+  padding: 12px 12px;
+  color: #1d1d1f;
+  vertical-align: middle;
+}
+.td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.td.bold { font-weight: 600; }
+.td.code { font-size: 11px; color: #7a7a7a; font-family: 'SF Mono', 'Menlo', monospace; }
+.td.name { font-weight: 500; max-width: 220px; white-space: normal; min-width: 140px; }
+
+/* Badges */
+.badge {
+  display: inline-block;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  letter-spacing: 0.02em;
+}
+.badge.region {
+  background: #f0f6ff;
+  color: #0066cc;
+}
+.badge.sector {
+  background: #f5f5f7;
+  color: #1d1d1f;
+}
+
+/* Grade */
+.grade {
+  display: inline-block;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 9px;
+  letter-spacing: 0.02em;
+}
+.grade-Ap, .grade-A { background: #e8f5e9; color: #1b5e20; }
+.grade-Bp { background: #e3f2fd; color: #0d47a1; }
+.grade-B { background: #fff8e1; color: #e65100; }
+
+/* Pagination */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.page-btn {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  color: #1d1d1f;
+  transition: background 0.15s, border-color 0.15s;
+}
+.page-btn:hover:not(:disabled) {
+  border-color: #0066cc;
+  color: #0066cc;
+}
+.page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.page-info {
+  font-size: 14px;
+  color: #7a7a7a;
+  min-width: 60px;
+  text-align: center;
+}
